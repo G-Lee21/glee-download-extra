@@ -1,22 +1,22 @@
 {
   "app": "MaewDamPC",
-  "version": "1.1.8",
-  "date": "2026-11-26",
+  "version": "1.2.0",
+  "date": "2026-12-14",
   "min_auto": "1.0.5",
   "notes": {
     "th": [
-      "ภาพเล็กของคลิปในแผงเลือกความชัดทุกสถานะ (รอเลือก 1 ลิงก์และคิว ‹ ›, เลือกแล้ว, กำลังส่องด้วยช่องจองไม่ให้ชื่อขยับ, และแถบตอนพับเก็บ)",
-      "ปุ่มความชัดทั้งหมดในแผง (480p, 720p, เสียง M4A, รูปปก) แสดงสีเต็มและกดเลือกโหลดเพิ่มได้ตลอด ไม่จางหรือล็อก",
-      "แผงเลือกความชัดปรับสีเข้ากับครบ 3 ธีม (ขาว · ดำ · สีรุ้ง) ไม่หายเอง และพับเก็บ/กางได้ตลอดเวลา",
-      "หน้าจอหลักสะอาดตาขึ้น แถบซ้ายกระชับ รวมตารางเดียว และวางแผงเลือกความชัดลอยเหนือตาราง (รวมการปรับปรุง 1.1.5–1.1.8)",
-      "หลังอัปเดตอย่าลืมรีโหลดส่วนขยาย Chrome / Edge (กด ⟳) ให้ขึ้น ส่วนขยาย 1.1.8 ตรงกับ โปรแกรม 1.1.8"
+      "แก้โหลดไฟล์จาก GitHub (codeload) ไม่ติด SHA-256 mismatch และตั้งชื่อไฟล์/หมวดอัตโนมัติถูกต้อง",
+      "หยุดแล้วโหลดต่อคลิปจาก % เดิมจริง (ทั้งโหมดหลายสายและ yt-dlp) พร้อมกู้ไฟล์หลังแก้ SHA-256 ในแอป",
+      "หน้าตาใหม่ 3 ธีมมาตรฐาน GLee (ขาว · ดำนีออน · สีรุ้ง) แถบซ้ายเลื่อนตามเมาส์ หน้าต่างตั้งค่าลอย Ctrl+, และแสดงพื้นที่ดิสก์ว่าง",
+      "แก้บั๊กครบ 166 ข้อ: ตารางเวรจันทร์-อาทิตย์และข้ามเที่ยงคืน, ปุ่ม Undo กู้รายการ, ตัดคุกกี้ข้ามโดเมน, พร็อกซีพร้อมปุ่มทดสอบ, ตัดช่วง FFmpeg ตรงเฟรม, และตรวจลายเซ็นอัปเดตเต็มไฟล์",
+      "หลังอัปเดตอย่าลืมรีโหลดส่วนขยาย Chrome / Edge (กด ⟳) ให้ขึ้น ส่วนขยาย 1.2.0 ตรงกับ โปรแกรม 1.2.0"
     ],
     "en": [
-      "Clip thumbnail in the Quality Picker across every state (waiting single/queue ‹ ›, picked, inspecting with fixed placeholder, and collapsed bar)",
-      "All quality buttons (480p, 720p, M4A audio, thumbnail) stay full-color and always clickable without dimming or locking",
-      "Soft-tinted Quality Picker matched to all 3 themes (White · Black · Rainbow), non-disappearing, and collapsible/expandable anytime",
-      "Cleaner main screen with streamlined sidebar, unified download table, and floating Quality Picker (includes 1.1.5–1.1.8 improvements)",
-      "After updating, reload the Chrome / Edge extension (click ⟳) to confirm Extension 1.1.8 matches App 1.1.8"
+      "Fixed GitHub archive (codeload) false SHA-256 mismatch with accurate filename and category detection",
+      "True pause and resume from previous progress (%) for both multi-part Turbo and yt-dlp downloads, plus temp-part recovery after fixing user SHA-256",
+      "Refreshed 3 GLee themes (White · Stealth Neon · Rainbow), sliding sidebar hover, floating Settings modal (Ctrl+,), and live free disk space display",
+      "166-bug reliability & security sweep: Monday-first cross-midnight scheduler, Undo list restore, cross-domain cookie stripping, Proxy Test, non-blocking frame-accurate FFmpeg trim, and full-manifest Ed25519 verification",
+      "After updating, reload the Chrome / Edge extension (click ⟳) to confirm Extension 1.2.0 matches App 1.2.0"
     ]
   },
   "announcement": {
@@ -25,10 +25,11 @@
   },
   "files": {
     "win-setup": {
-      "url": "https://github.com/G-Lee21/glee-download-extra/releases/download/load-v1.1.8/GLee-Load-1.1.8-Setup.exe",
-      "size": 80181648,
-      "sha256": "5ba39cda54cce778abfa11d85a79ac88dc6869227d0d74f041d62d8158d01255"
+      "url": "https://github.com/G-Lee21/glee-download-extra/releases/download/load-v1.2.0/GLee-Load-1.2.0-Setup.exe",
+      "size": 81700826,
+      "sha256": "6d2947c7a1cb1c80403173ce12c2ab17baf06cdd71c39109d86b200dd96fe6d0"
     }
   },
-  "sig": "GkEGYZaLRVhHMHh3P622KdsX14iLxM6/30Wwf0TqHPn2wcOagFciygaMZygkNs0h5PSz5ghm/DBRBJgDhyd2Bw=="
+  "sig": "dvPbMy2IHLc2XWZXxoBjOwBVcKW62N2C6wq3osA8UklXlx6fq6K0Di8GiNzZXoQxzgSaAMp6U2o5x79uTTVoCA==",
+  "manifest_sig": "lA6wrHHEH2teeUS47frVR8Y0dVVdQM3SjqnXtui8f8+dT0tPnljtNDh4itZt4IUMLMrr3hSgFUDCdKRFPj+KCA=="
 }
